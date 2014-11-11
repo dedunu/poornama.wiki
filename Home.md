@@ -2,10 +2,10 @@
 
 This project is developed to serve Poornama Transport Service.
 
-[Coding Standards](http://code.dedunu.info/poornama/wiki/Coding%20Standards)
+[Coding Standards](https://github.com/dedunumax/poornama/wiki/Coding-Standards)
 
-[Developer Notes](http://code.dedunu.info/poornama/wiki/Developer%20Notes)
+[Developer Notes](https://github.com/dedunumax/poornama/wiki/Developer-Notes)
 
-[Software Requirements](http://code.dedunu.info/poornama/wiki/Software%20Requirements)
+[Software Requirements](https://github.com/dedunumax/poornama/wiki/Software-Requirements)
 
-[Deployment Instructions](http://code.dedunu.info/poornama/wiki/Deployment%20Instructions)
+[Deployment Instructions](https://github.com/dedunumax/poornama/wiki/Deployment-Instructions)
