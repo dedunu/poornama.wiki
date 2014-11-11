@@ -1,4 +1,4 @@
-1. Install and configure [required production softwares](http://code.dedunu.info/poornama/wiki/Software%20Requirements) with basic configurations.
+1. Install and configure [required production softwares](https://github.com/dedunumax/poornama/wiki/Software-Requirements) with basic configurations.
 
 2. Create database in MySQL with below details.
       
