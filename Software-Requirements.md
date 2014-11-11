@@ -1,4 +1,4 @@
-## # Production Software Requirements #
+### Production Software Requirements
 
 * Ubuntu Server 14.10
 
@@ -9,7 +9,7 @@
 * GlassFish 4.1
 
 
-# Development Software Requirements #
+### Development Software Requirements
 
 * Ubuntu 14.10
 
