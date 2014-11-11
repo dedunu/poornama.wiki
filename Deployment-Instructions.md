@@ -9,6 +9,6 @@ Password        :   rootroot
 ```
 
 
-3. Make sure /home/dedunu/code/poornama/code/poornama_home/logs/ is accessible for GlassFish Application Server.
+3. Make sure /opt/poornama/logs/ is accessible for GlassFish Application Server.
 
 4. Deploy poornama.ear to Glassfish.
