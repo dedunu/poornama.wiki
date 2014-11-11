@@ -3,8 +3,6 @@
 2. Create database in MySQL with below details.
       
 ```
-#!
-
 Database name   :   poornama
 Username        :   root
 Password        :   rootroot
