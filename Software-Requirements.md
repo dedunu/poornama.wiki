@@ -11,9 +11,9 @@
 
 ### Development Software Requirements
 
-* Ubuntu 14.10
+* Ubuntu 14.10/Windows 8/OS X 10.10.x
 
-* IntelliJ IDEA 14.0
+* IntelliJ IDEA 14.0/Eclipse Luna
 
 * Oracle JDK 1.8.0_20
 
